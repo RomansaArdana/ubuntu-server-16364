@@ -1,0 +1,13 @@
+# Active UFW Firewall Rules (sudo ufw status verbose)
+# Default Policy: deny (incoming), allow (outgoing), disabled (routed)
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH (Key-only auth)
+53                         ALLOW IN    Anywhere                   # DNS BIND9 (TCP/UDP)
+80/tcp                     ALLOW IN    Anywhere                   # HTTP Apache (Web, Admin, Webmail)
+21/tcp                     ALLOW IN    Anywhere                   # FTP Control (vsftpd)
+40000:40100/tcp            ALLOW IN    Anywhere                   # FTP Passive Ports
+25/tcp                     ALLOW IN    Anywhere                   # SMTP Postfix
+110/tcp                    ALLOW IN    Anywhere                   # POP3 Dovecot
+143/tcp                    ALLOW IN    Anywhere                   # IMAP Dovecot

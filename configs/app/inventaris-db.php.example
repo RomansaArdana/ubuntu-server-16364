@@ -1,0 +1,10 @@
+<?php
+// /etc/inventaris/db.php (REDACTED TEMPLATE FOR PORTFOLIO)
+// Stored outside DocumentRoot and referenced via Apache SetEnv INVENTARIS_CONFIG
+return [
+    'host' => '127.0.0.1',
+    'port' => 3306,
+    'dbname' => 'db_inventaris',
+    'username' => 'app_inventaris',
+    'password' => '<REDACTED_APP_DB_PASSWORD>',
+];

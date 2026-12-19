@@ -1,0 +1,13 @@
+# Secrets, private keys, and backups (NEVER commit!)
+.env
+.env.*
+*.key
+*.pem
+id_rsa
+id_ed25519
+*.bak
+*.sql
+*.sql.gz
+*.log
+.DS_Store
+Thumbs.db

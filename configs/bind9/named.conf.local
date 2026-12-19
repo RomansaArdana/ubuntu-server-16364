@@ -1,0 +1,4 @@
+﻿zone "a11202516364.local" {
+        type master;
+        file "/etc/bind/db.a11202516364.local";
+};
